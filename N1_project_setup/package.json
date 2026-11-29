@@ -1,0 +1,20 @@
+{
+  "name": "n1_project_setup",
+  "version": "1.0.0",
+  "description": "N1 project setup with npm",
+  "main": "index.js",
+  "scripts": {
+    "test": "node --test",
+    "start": "node index.js",
+    "dev": "nodemon index.js"
+  },
+  "keywords": [],
+  "author": "Mark Allen Medrano",
+  "license": "ISC",
+  "dependencies": {
+    "lodash": "^4.17.21"
+  },
+  "devDependencies": {
+    "nodemon": "^3.1.0"
+  }
+}
