@@ -1,0 +1,9 @@
+{
+  "name": "elec3-nodejs-set-1",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Root commands for the ELEC 3 Node.js Set 1 activities",
+  "scripts": {
+    "start": "npm --prefix N1_project_setup start"
+  }
+}

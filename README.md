@@ -22,12 +22,14 @@ Open a terminal in the main project folder.
 
 ### N1: Project setup
 
+From the main project folder, install N1's dependencies once, then start N1:
+
 ```powershell
-cd N1_project_setup
-npm install
+npm --prefix .\N1_project_setup install
 npm start
-cd ..
 ```
+
+The root `npm start` command runs N1. You can also run it from inside `N1_project_setup` with `npm start`.
 
 ### N2: Modular calculator
 
