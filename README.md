@@ -1,6 +1,6 @@
 # Elec3_NodeJS_Program (Set 1)
 
-**Name:** Mark Allen Medrano
+**Name:** Mark Reuben D. Geñoso
 **Section:** IV-BSIT B
 
 **Repository:** https://github.com/Aizz27/Elec3_NodeJS_Program
